@@ -1,0 +1,6 @@
+{"id":"design","kind":"design","date":"2026-10-03","author":"p1","passages":[["a","public","一号潮盏的浪纹承自白渡纹样室的水波样稿，由我改图。"],["b","internal","二号另用柳涧坊送来的云纹，先别公开。"]]}
+{"id":"trial","kind":"workshop","date":"2026-10-06","author":"w1","passages":[["a","public","试样甲盏在白渡工坊试过叠釉。"],["b","internal","放到正式件前已删除这道试烧，正式件的盏身仍由柳涧代烧。"]]}
+{"id":"handoff","kind":"workshop","date":"2026-10-09","author":"w3","passages":[["a","public","送展的一号潮盏底座，本坊接手成型，盏身的后绘另交谈晴。"],["b","public","谈师傅改绘了另一件星纹盘，沿用自己的底稿。"]]}
+{"id":"interview","kind":"interview","date":"2026-10-11","author":"p3","passages":[["a","public","潮盏的水波纹让我想起白渡旧稿。那一套我听说是在白渡烧的，没见装窑。"],["b","internal","记录员问到正式件盏身，我看到的应当是签名试样，无法确认。"]]}
+{"id":"slip","kind":"workshop","date":"2026-10-12","author":"w1","passages":[["a","public","经手簿补抄，一号潮盏盏身由老白坊代烧。"],["b","public","盏的底座造型来自苏楚的部件稿，不涉及后绘。"]]}
+{"id":"notice","kind":"correction","date":"2026-10-17","author":"w1","passages":[["a","public","经手簿上一号的盏身代烧说法应改为试样甲盏，前期装箱条签印成了同一个简称。"],["b","public","老白坊就是工坊，不能用纹样室的名称署名。"]]}
